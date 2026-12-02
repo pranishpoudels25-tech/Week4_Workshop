@@ -1,0 +1,14 @@
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.GeneratedMSBuildEditorConfig.editorconfig
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.AssemblyInfoInputs.cache
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.AssemblyInfo.cs
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.csproj.CoreCompileInputs.cache
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.exe
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.deps.json
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.runtimeconfig.json
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.dll
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.pdb
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.dll
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\obj\Debug\net10.0\refint\ClassObjectMethods.dll
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.pdb
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.genruntimeconfig.cache
+E:\ICP\3rd\Application Development\Week4\ClassObjectMethods\obj\Debug\net10.0\ref\ClassObjectMethods.dll
